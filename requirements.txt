@@ -1,0 +1,4 @@
+python-telegram-bot>=22.0,<23
+# [default] incluye yt-dlp-ejs; [deno] instala el runtime JavaScript que YouTube exige desde finales de 2025
+yt-dlp[default,deno]>=2026.12.12
+python-dotenv>=1.0

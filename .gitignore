@@ -1,0 +1,9 @@
+# Secretos: el token del bot vive aquí, nunca en el repositorio
+.env
+.venv/
+__pycache__/
+*.pyc
+*.mp3
+*.part
+*.webm
+*.m4a
